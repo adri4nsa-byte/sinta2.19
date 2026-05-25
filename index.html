@@ -1,0 +1,1248 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FSTT ISTN SCIENCE - Edukasi Jurnal SINTA 2</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f5f3ff;
+    color:#1e1b4b;
+    transition:0.3s;
+}
+
+body.dark{
+    background:#0f172a;
+    color:#e5e7eb;
+}
+
+a{
+    text-decoration:none;
+}
+
+.container{
+    width:90%;
+    max-width:1300px;
+    margin:auto;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:999;
+    background:linear-gradient(90deg,#4c1d95,#7c3aed);
+    padding:15px 0;
+    box-shadow:0 4px 20px rgba(0,0,0,0.2);
+}
+
+.nav-wrapper{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo{
+    color:white;
+    font-size:22px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    gap:20px;
+    list-style:none;
+}
+
+nav ul li a{
+    color:white;
+    font-size:14px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#facc15;
+}
+
+.dark-btn{
+    background:white;
+    border:none;
+    padding:8px 15px;
+    border-radius:30px;
+    cursor:pointer;
+    font-weight:600;
+    color:#4c1d95;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(76,29,149,0.85),rgba(124,58,237,0.85)),
+    url('https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=1200');
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:120px 20px;
+}
+
+.hero-content{
+    max-width:900px;
+    margin:auto;
+    animation:fade 1.5s ease;
+}
+
+.hero h1{
+    font-size:55px;
+    margin-bottom:20px;
+    color:#facc15;
+}
+
+.hero h2{
+    font-size:28px;
+    margin-bottom:20px;
+    font-weight:500;
+}
+
+.hero p{
+    line-height:1.9;
+    margin-bottom:10px;
+    font-size:16px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:14px 30px;
+    background:linear-gradient(90deg,#facc15,#fde047);
+    color:#1e1b4b;
+    border-radius:40px;
+    font-weight:600;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+    box-shadow:0 8px 20px rgba(250,204,21,0.5);
+}
+
+/* SECTION */
+
+section{
+    padding:90px 0;
+}
+
+.section-title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.section-title h2{
+    font-size:38px;
+    margin-bottom:10px;
+    color:#5b21b6;
+}
+
+body.dark .section-title h2{
+    color:#facc15;
+}
+
+.section-title p{
+    color:#64748b;
+}
+
+/* ABOUT */
+
+.about-box{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    line-height:2;
+    box-shadow:0 10px 25px rgba(0,0,0,0.08);
+}
+
+body.dark .about-box{
+    background:#1e293b;
+}
+
+/* SEARCH */
+
+.tools{
+    display:flex;
+    gap:15px;
+    flex-wrap:wrap;
+    justify-content:center;
+    margin-bottom:40px;
+}
+
+.tools input,
+.tools select{
+    padding:12px 16px;
+    border-radius:12px;
+    border:1px solid #ddd;
+    min-width:250px;
+    font-family:'Poppins',sans-serif;
+}
+
+/* CARDS */
+
+.journal-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+    gap:25px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:22px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+    border-top:6px solid #7c3aed;
+}
+
+body.dark .card{
+    background:#1e293b;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.badge{
+    display:inline-block;
+    background:#ede9fe;
+    color:#5b21b6;
+    padding:6px 12px;
+    border-radius:30px;
+    font-size:12px;
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.card h3{
+    margin-bottom:15px;
+    color:#5b21b6;
+    font-size:20px;
+}
+
+body.dark .card h3{
+    color:#facc15;
+}
+
+.card p{
+    font-size:14px;
+    line-height:1.8;
+    margin-bottom:12px;
+}
+
+.btn-small{
+    display:inline-block;
+    margin-top:10px;
+    margin-right:8px;
+    padding:10px 16px;
+    background:#5b21b6;
+    color:white;
+    border-radius:10px;
+    font-size:13px;
+}
+
+.btn-small:hover{
+    background:#7c3aed;
+}
+
+/* EDU */
+
+.edu-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.edu-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.08);
+}
+
+body.dark .edu-card{
+    background:#1e293b;
+}
+
+.edu-card h3{
+    color:#5b21b6;
+    margin-bottom:15px;
+}
+
+body.dark .edu-card h3{
+    color:#facc15;
+}
+
+.edu-card p{
+    line-height:1.9;
+}
+
+/* TIPS */
+
+.tips{
+    background:white;
+    padding:35px;
+    border-radius:20px;
+    box-shadow:0 10px 20px rgba(0,0,0,0.08);
+}
+
+body.dark .tips{
+    background:#1e293b;
+}
+
+.tips ol{
+    padding-left:20px;
+    line-height:2.2;
+}
+
+/* WARNING */
+
+.warning{
+    margin-top:40px;
+    background:#fef3c7;
+    padding:30px;
+    border-left:8px solid #f59e0b;
+    border-radius:15px;
+    line-height:2;
+}
+
+body.dark .warning{
+    background:#78350f;
+    color:white;
+}
+
+/* FOOTER */
+
+footer{
+    background:linear-gradient(90deg,#4c1d95,#7c3aed);
+    color:white;
+    text-align:center;
+    padding:35px 20px;
+}
+
+/* TOP BUTTON */
+
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#facc15;
+    border:none;
+    padding:15px;
+    border-radius:50%;
+    cursor:pointer;
+    font-weight:bold;
+    display:none;
+    z-index:99;
+    box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+/* ANIMATION */
+
+@keyframes fade{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+/* MOBILE */
+
+@media(max-width:768px){
+
+    .nav-wrapper{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:38px;
+    }
+
+    .hero h2{
+        font-size:22px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav>
+<div class="container nav-wrapper">
+
+<div class="logo">
+FSTT ISTN SCIENCE
+</div>
+
+<ul>
+<li><a href="#home">Beranda</a></li>
+<li><a href="#tentang">Tentang</a></li>
+<li><a href="#jurnal">Daftar Jurnal</a></li>
+<li><a href="#apc">Edukasi APC</a></li>
+<li><a href="#tips">Tips Submit</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+
+<button class="dark-btn" onclick="toggleDarkMode()">🌙 Mode</button>
+
+</div>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>FSTT ISTN SCIENCE</h1>
+
+<h2>
+(TIF, SI, Fisika, Matematika)
+</h2>
+
+<p>
+Edukasi Publikasi Ilmiah:
+Jurnal SINTA LEVEL INI, Scope, dan APC
+</p>
+
+<p>
+Hasil Karya PKL SMK AL-MUHTADIN di Labkom FSTT ISTN
+</p>
+
+<p>
+Bimbingan: <b>Riadi Marta Dinata</b>
+</p>
+
+<a href="#jurnal" class="btn">
+Lihat Daftar Jurnal
+</a>
+
+</div>
+
+</section>
+
+<!-- ABOUT -->
+
+<section id="tentang">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Tentang Program</h2>
+<p>Media edukasi publikasi ilmiah untuk siswa dan mahasiswa</p>
+</div>
+
+<div class="about-box">
+
+<p>
+Website ini dibuat sebagai hasil karya PKL siswa
+SMK AL-MUHTADIN di Laboratorium Komputer FSTT ISTN.
+Website bertujuan membantu mahasiswa, siswa PKL,
+dan civitas akademika memahami dasar pemilihan jurnal ilmiah,
+scope penelitian, APC (Article Processing Charge),
+serta pentingnya verifikasi informasi publikasi ilmiah.
+</p>
+
+<br>
+
+<p>
+Website ini bukan sumber resmi akreditasi jurnal,
+bukan promosi jurnal tertentu,
+dan bukan jaminan penerimaan artikel.
+Semua informasi perlu diverifikasi ulang melalui
+website resmi jurnal dan portal SINTA.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- JOURNAL -->
+
+<section id="jurnal">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Daftar Jurnal SINTA 2</h2>
+<p>Contoh jurnal edukasi untuk bidang sains, teknik, pendidikan, dan teknologi</p>
+</div>
+
+<!-- SEARCH -->
+
+<div class="tools">
+
+<input type="text" id="searchInput" placeholder="Cari jurnal atau scope...">
+
+<select id="filterSelect">
+<option value="all">Semua Bidang</option>
+<option value="sains">Sains</option>
+<option value="teknik">Teknik</option>
+<option value="pendidikan">Pendidikan</option>
+<option value="informatika">Informatika</option>
+<option value="matematika">Matematika</option>
+</select>
+
+</div>
+
+<!-- GRID -->
+
+<div class="journal-grid" id="journalGrid">
+
+<!-- CARD -->
+
+<div class="card" data-category="sains">
+
+<span class="badge">SINTA 2</span>
+
+<h3>LIMNOTEK</h3>
+
+<p>
+<b>Scope:</b><br>
+Limnology dan inland water sciences
+di wilayah tropis Indonesia.
+</p>
+
+<p>
+<b>APC:</b><br>
+Submission Fee Gratis / Rp 0
+</p>
+
+<p>
+<b>Cocok untuk:</b><br>
+Lingkungan, perairan darat,
+hidrologi, ekologi.
+</p>
+
+<p>
+<b>Catatan:</b><br>
+Data perlu diverifikasi ulang
+melalui website resmi jurnal.
+</p>
+
+<p>
+<b>Terakhir perlu diverifikasi:</b><br>
+Periksa kembali sebelum submit.
+</p>
+
+<a class="btn-small"
+href="https://ejournal.brin.go.id/limnotek"
+target="_blank">
+Kunjungi Jurnal
+</a>
+
+<a class="btn-small"
+href="https://sinta.kemdikbud.go.id/"
+target="_blank">
+Cek SINTA
+</a>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card" data-category="sains">
+
+<span class="badge">SINTA 2</span>
+
+<h3>ECSOFiM</h3>
+
+<p>
+<b>Scope:</b><br>
+Economic and Social Fisheries
+and Marine Sciences.
+</p>
+
+<p>
+<b>APC:</b><br>
+Tidak ditemukan secara eksplisit
+pada website resmi.
+</p>
+
+<p>
+<b>Cocok untuk:</b><br>
+Perikanan, kelautan,
+ekonomi maritim.
+</p>
+
+<p>
+<b>Catatan:</b><br>
+Penulis wajib memeriksa
+laman jurnal terbaru.
+</p>
+
+<p>
+<b>Terakhir perlu diverifikasi:</b><br>
+Periksa kembali sebelum submit.
+</p>
+
+<a class="btn-small"
+href="https://ecsofim.ub.ac.id/index.php/ecsofim"
+target="_blank">
+Kunjungi Jurnal
+</a>
+
+<a class="btn-small"
+href="https://sinta.kemdikbud.go.id/"
+target="_blank">
+Cek SINTA
+</a>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card" data-category="matematika pendidikan">
+
+<span class="badge">SINTA 2</span>
+
+<h3>Jurnal Riset Pendidikan Matematika</h3>
+
+<p>
+<b>Scope:</b><br>
+Technology in Mathematics Learning,
+innovative learning models,
+mathematics education.
+</p>
+
+<p>
+<b>APC:</b><br>
+Tidak disebutkan secara eksplisit
+pada website resmi.
+</p>
+
+<p>
+<b>Cocok untuk:</b><br>
+Pendidikan matematika,
+GeoGebra,
+e-learning matematika.
+</p>
+
+<p>
+<b>Catatan:</b><br>
+APC dapat berubah sewaktu-waktu.
+</p>
+
+<p>
+<b>Terakhir perlu diverifikasi:</b><br>
+Periksa kembali sebelum submit.
+</p>
+
+<a class="btn-small"
+href="https://journal.uny.ac.id/index.php/jrpm"
+target="_blank">
+Kunjungi Jurnal
+</a>
+
+<a class="btn-small"
+href="https://sinta.kemdikbud.go.id/"
+target="_blank">
+Cek SINTA
+</a>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card" data-category="teknik informatika">
+
+<span class="badge">SINTA 2</span>
+
+<h3>Jurnal Penginderaan Jauh dan Pengolahan Data Citra Digital</h3>
+
+<p>
+<b>Scope:</b><br>
+Remote sensing,
+digital image processing,
+data acquisition,
+information dissemination.
+</p>
+
+<p>
+<b>APC:</b><br>
+Submission fee tidak disebutkan
+secara jelas.
+</p>
+
+<p>
+<b>Cocok untuk:</b><br>
+Artificial Intelligence,
+GIS, citra satelit,
+computer vision.
+</p>
+
+<p>
+<b>Catatan:</b><br>
+Perlu konfirmasi langsung
+ke editor jurnal.
+</p>
+
+<p>
+<b>Terakhir perlu diverifikasi:</b><br>
+Periksa kembali sebelum submit.
+</p>
+
+<a class="btn-small"
+href="https://journal.its.ac.id/index.php/inderaja/index"
+target="_blank">
+Kunjungi Jurnal
+</a>
+
+<a class="btn-small"
+href="https://sinta.kemdikbud.go.id/"
+target="_blank">
+Cek SINTA
+</a>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card" data-category="sains">
+
+<span class="badge">SINTA 2</span>
+
+<h3>Floribunda</h3>
+
+<p>
+<b>Scope:</b><br>
+Plant diversity,
+taxonomy and sistematics
+of Malesian flora.
+</p>
+
+<p>
+<b>APC:</b><br>
+Submission Gratis / Rp 0
+</p>
+
+<p>
+<b>Cocok untuk:</b><br>
+Botani, biodiversitas,
+taksonomi tumbuhan.
+</p>
+
+<p>
+<b>Catatan:</b><br>
+Data perlu diverifikasi ulang.
+</p>
+
+<p>
+<b>Terakhir perlu diverifikasi:</b><br>
+Periksa kembali sebelum submit.
+</p>
+
+<a class="btn-small"
+href="http://www.ptti.or.id/journal/index.php/Floribunda"
+target="_blank">
+Kunjungi Jurnal
+</a>
+
+<a class="btn-small"
+href="https://sinta.kemdikbud.go.id/"
+target="_blank">
+Cek SINTA
+</a>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card" data-category="sains pendidikan">
+
+<span class="badge">SINTA 2</span>
+
+<h3>JPFA</h3>
+
+<p>
+<b>Scope:</b><br>
+Physics Education,
+Instrumentation Physics,
+Sensor System,
+Biomedical Engineering.
+</p>
+
+<p>
+<b>APC:</b><br>
+Article Submission Fee Gratis / Rp 0
+</p>
+
+<p>
+<b>Cocok untuk:</b><br>
+Fisika, sensor,
+kontrol sistem,
+pendidikan fisika.
+</p>
+
+<p>
+<b>Catatan:</b><br>
+APC dapat berubah sewaktu-waktu.
+</p>
+
+<p>
+<b>Terakhir perlu diverifikasi:</b><br>
+Periksa kembali sebelum submit.
+</p>
+
+<a class="btn-small"
+href="https://journal.unesa.ac.id/index.php/jpfa/index"
+target="_blank">
+Kunjungi Jurnal
+</a>
+
+<a class="btn-small"
+href="https://sinta.kemdikbud.go.id/"
+target="_blank">
+Cek SINTA
+</a>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card" data-category="pendidikan">
+
+<span class="badge">SINTA 2</span>
+
+<h3>IJERLAS</h3>
+
+<p>
+<b>Scope:</b><br>
+Education,
+Educational Evaluation,
+Assessment,
+Measurement in Education.
+</p>
+
+<p>
+<b>APC:</b><br>
+Submission & Review Gratis / Rp 0
+</p>
+
+<p>
+<b>Cocok untuk:</b><br>
+Pendidikan,
+evaluasi pembelajaran,
+social science.
+</p>
+
+<p>
+<b>Catatan:</b><br>
+Data perlu diverifikasi ulang.
+</p>
+
+<p>
+<b>Terakhir perlu diverifikasi:</b><br>
+Periksa kembali sebelum submit.
+</p>
+
+<a class="btn-small"
+href="https://radjapublika.com/index.php/Ijerlas"
+target="_blank">
+Kunjungi Jurnal
+</a>
+
+<a class="btn-small"
+href="https://sinta.kemdikbud.go.id/"
+target="_blank">
+Cek SINTA
+</a>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card" data-category="teknik">
+
+<span class="badge">SINTA 2</span>
+
+<h3>KAPAL</h3>
+
+<p>
+<b>Scope:</b><br>
+Marine Engineering,
+Ship Design,
+Ocean Renewable Energy,
+Port Engineering.
+</p>
+
+<p>
+<b>APC:</b><br>
+Submission Gratis / Rp 0
+</p>
+
+<p>
+<b>Cocok untuk:</b><br>
+Teknik kelautan,
+kapal,
+energi laut.
+</p>
+
+<p>
+<b>Catatan:</b><br>
+Periksa website resmi jurnal.
+</p>
+
+<p>
+<b>Terakhir perlu diverifikasi:</b><br>
+Periksa kembali sebelum submit.
+</p>
+
+<a class="btn-small"
+href="https://ejournal.undip.ac.id/index.php/kapal"
+target="_blank">
+Kunjungi Jurnal
+</a>
+
+<a class="btn-small"
+href="https://sinta.kemdikbud.go.id/"
+target="_blank">
+Cek SINTA
+</a>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card" data-category="pendidikan">
+
+<span class="badge">SINTA 2</span>
+
+<h3>Jurnal Sipakatau</h3>
+
+<p>
+<b>Scope:</b><br>
+Community service,
+social innovation,
+community empowerment.
+</p>
+
+<p>
+<b>APC:</b><br>
+Tidak ditemukan secara eksplisit.
+</p>
+
+<p>
+<b>Cocok untuk:</b><br>
+Pengabdian masyarakat,
+sosial,
+community engagement.
+</p>
+
+<p>
+<b>Catatan:</b><br>
+Perlu konfirmasi editor jurnal.
+</p>
+
+<p>
+<b>Terakhir perlu diverifikasi:</b><br>
+Periksa kembali sebelum submit.
+</p>
+
+<a class="btn-small"
+href="https://journal.globresco.com/index.php/Sipakatau"
+target="_blank">
+Kunjungi Jurnal
+</a>
+
+<a class="btn-small"
+href="https://sinta.kemdikbud.go.id/"
+target="_blank">
+Cek SINTA
+</a>
+
+</div>
+
+<!-- CARD -->
+
+<div class="card" data-category="sains">
+
+<span class="badge">SINTA 2</span>
+
+<h3>Jurnal Sumberdaya Lahan</h3>
+
+<p>
+<b>Scope:</b><br>
+Soil Science,
+Agricultural Climate,
+Water Resources,
+Land Resource Research.
+</p>
+
+<p>
+<b>APC:</b><br>
+Tidak disebutkan secara eksplisit.
+</p>
+
+<p>
+<b>Cocok untuk:</b><br>
+Pertanian,
+lingkungan,
+tanah,
+iklim.
+</p>
+
+<p>
+<b>Catatan:</b><br>
+Data perlu diverifikasi ulang
+melalui website resmi.
+</p>
+
+<p>
+<b>Terakhir perlu diverifikasi:</b><br>
+Periksa kembali sebelum submit.
+</p>
+
+<a class="btn-small"
+href="https://epublikasi.pertanian.go.id/berkala/jsl/about"
+target="_blank">
+Kunjungi Jurnal
+</a>
+
+<a class="btn-small"
+href="https://sinta.kemdikbud.go.id/"
+target="_blank">
+Cek SINTA
+</a>
+
+</div>
+
+</div>
+
+<!-- WARNING -->
+
+<div class="warning">
+
+<h3>⚠️ Peringatan Akademik</h3>
+
+<p>
+Informasi APC, scope, dan status akreditasi
+dapat berubah sewaktu-waktu.
+Website ini hanya media edukasi.
+Penulis wajib memverifikasi ulang
+melalui laman resmi jurnal dan portal SINTA
+sebelum melakukan submit artikel.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- EDUKASI -->
+
+<section id="apc">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Edukasi APC dan Scope</h2>
+<p>Memahami dasar publikasi ilmiah</p>
+</div>
+
+<div class="edu-grid">
+
+<div class="edu-card">
+<h3>Apa itu SINTA?</h3>
+<p>
+SINTA adalah sistem Science and Technology Index
+yang digunakan untuk akreditasi dan pemeringkatan
+jurnal ilmiah nasional Indonesia.
+</p>
+</div>
+
+<div class="edu-card">
+<h3>Apa itu Scope?</h3>
+<p>
+Scope jurnal adalah cakupan bidang keilmuan
+yang diterima oleh jurnal tersebut.
+</p>
+</div>
+
+<div class="edu-card">
+<h3>Apa itu APC?</h3>
+<p>
+APC adalah Article Processing Charge,
+yaitu biaya pengolahan artikel pada beberapa jurnal.
+</p>
+</div>
+
+<div class="edu-card">
+<h3>Jenis APC</h3>
+<p>
+Gratis, berbayar, waiver,
+tidak dicantumkan,
+atau perlu korespondensi editor.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- TIPS -->
+
+<section id="tips">
+
+<div class="container">
+
+<div class="section-title">
+<h2>Tips Submit Artikel</h2>
+<p>Panduan sederhana untuk penulis pemula</p>
+</div>
+
+<div class="tips">
+
+<ol>
+<li>Pastikan artikel sesuai scope jurnal.</li>
+<li>Periksa template artikel resmi.</li>
+<li>Cek frekuensi terbit jurnal.</li>
+<li>Periksa APC langsung di website resmi.</li>
+<li>Hindari jurnal predator.</li>
+<li>Gunakan email aktif.</li>
+<li>Pelajari artikel yang sudah diterbitkan.</li>
+<li>Jangan submit artikel yang sama ke beberapa jurnal.</li>
+<li>Periksa plagiarisme dan tata bahasa.</li>
+<li>Lakukan revisi sesuai reviewer/editor.</li>
+</ol>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer id="kontak">
+
+<p>
+© 2026 FSTT ISTN SCIENCE —
+Karya PKL Penulis di atas di Labkom FSTT ISTN.
+</p>
+
+<p>
+Bimbingan: Riadi Marta Dinata
+</p>
+
+</footer>
+
+<!-- TOP BUTTON -->
+
+<button onclick="topFunction()" id="topBtn">
+↑
+</button>
+
+<script>
+
+/* DARK MODE */
+
+function toggleDarkMode(){
+    document.body.classList.toggle("dark");
+}
+
+/* SEARCH */
+
+const searchInput = document.getElementById("searchInput");
+const filterSelect = document.getElementById("filterSelect");
+const cards = document.querySelectorAll(".card");
+
+function filterCards(){
+
+    const keyword = searchInput.value.toLowerCase();
+    const category = filterSelect.value;
+
+    cards.forEach(card => {
+
+        const text = card.innerText.toLowerCase();
+        const cardCategory = card.dataset.category;
+
+        const matchKeyword = text.includes(keyword);
+
+        const matchCategory =
+        category === "all" ||
+        cardCategory.includes(category);
+
+        if(matchKeyword && matchCategory){
+            card.style.display = "block";
+        }else{
+            card.style.display = "none";
+        }
+
+    });
+
+}
+
+searchInput.addEventListener("keyup",filterCards);
+filterSelect.addEventListener("change",filterCards);
+
+/* BACK TO TOP */
+
+let topBtn = document.getElementById("topBtn");
+
+window.onscroll = function(){
+
+    if(document.body.scrollTop > 300 ||
+       document.documentElement.scrollTop > 300){
+
+        topBtn.style.display = "block";
+
+    }else{
+
+        topBtn.style.display = "none";
+    }
+};
+
+function topFunction(){
+
+    document.body.scrollTop = 0;
+    document.documentElement.scrollTop = 0;
+}
+
+</script>
+
+</body>
+</html>
